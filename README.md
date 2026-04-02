@@ -242,7 +242,7 @@ Password: admin123
 # Database Configuration
 ATLASDB_URL=mongodb://real keyadd/serviceBooking
 # For MongoDB Atlas (cloud):
-# ATLASDB_URL=mongodb+srv://username& key:password@cluster.mongodb.net/serviceBooking
+# ATLASDB_URL=mongodb+srv://username& key:password@cluster.mongodb.net/write your  clustr name 
 
 # Session Secret (Change this to a random string)
 SECRET=your_super_secret_key_here_change_this
