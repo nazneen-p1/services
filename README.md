@@ -240,7 +240,7 @@ Password: admin123
 
 ```env
 # Database Configuration
-ATLASDB_URL=mongodb://real keyadd/serviceBooking
+ATLASDB_URL=mongodb://real keyadd/also write name 
 # For MongoDB Atlas (cloud):
 # ATLASDB_URL=mongodb+srv://username& key:password@cluster.mongodb.net/write your  clustr name 
 
