@@ -240,9 +240,9 @@ Password: admin123
 
 ```env
 # Database Configuration
-ATLASDB_URL=mongodb://127.0.0.1:27017/serviceBooking
+ATLASDB_URL=mongodb://real keyadd/serviceBooking
 # For MongoDB Atlas (cloud):
-# ATLASDB_URL=mongodb+srv://username:password@cluster.mongodb.net/serviceBooking
+# ATLASDB_URL=mongodb+srv://username& key:password@cluster.mongodb.net/serviceBooking
 
 # Session Secret (Change this to a random string)
 SECRET=your_super_secret_key_here_change_this
@@ -250,7 +250,7 @@ SECRET=your_super_secret_key_here_change_this
 # Server Port
 PORT=8080
 
-# Razorpay Configuration (Get from: https://dashboard.razorpay.com/app/keys)
+# Razorpay Configuration (Get from: ://dashboard.razorpay.com/app/keys)
 RAZORPAY_KEY_ID=your_razorpay_key_id_here
 RAZORPAY_KEY_SECRET=your_razorpay_key_secret_here
 ```
@@ -259,7 +259,7 @@ RAZORPAY_KEY_SECRET=your_razorpay_key_secret_here
 
 #### Option 1: Local MongoDB
 ```env
-ATLASDB_URL=mongodb://127.0.0.1:27017/serviceBooking
+ATLASDB_URL=mongodb://343.3333/serviceBooking
 ```
 
 #### Option 2: MongoDB Atlas (Cloud)
@@ -267,7 +267,7 @@ ATLASDB_URL=mongodb://127.0.0.1:27017/serviceBooking
 2. Get connection string
 3. Replace in .env:
 ```env
-ATLASDB_URL=mongodb+srv://username:password@cluster.mongodb.net/serviceBooking
+ATLASDB_URL=mongodb+srv://username here:password@cluster.mongodb.met/serviceBooking
 ```
 
 ---
